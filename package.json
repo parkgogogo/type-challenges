@@ -31,6 +31,7 @@
     "@types/prompts": "^2.4.9",
     "ansis": "^4.1.0",
     "eslint": "^8.56.0",
+    "eslint-config-prettier": "^10.1.8",
     "prompts": "^2.4.2",
     "typescript": "^5.3.3",
     "utility-types": "^3.10.0"
